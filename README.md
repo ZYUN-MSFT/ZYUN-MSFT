@@ -1,11 +1,13 @@
 ## 👋 Hi There
 
-This is my **Microsoft Company Github Account**.
+***Checkout from Microsoft on January 2026.***
 
-***Will mainly focus on the Microsoft scoped working materials.***
+> This is my previous **Microsoft Company Github Account**.
+> 
+> Mainly focus on the Microsoft scoped working materials.
 
 ---
 
-My Personal Github ➡️ _https://github.com/sigmarising_
+**My Personal Github** ➡️ _https://github.com/sigmarising_
 
 > _HERE Comes the FEELING..._
