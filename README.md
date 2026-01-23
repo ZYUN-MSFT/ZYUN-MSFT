@@ -1,6 +1,6 @@
 ## 👋 Hi There
 
-***Checkout from Microsoft on January 2026.***
+***Checkout from Microsoft on January 26th, 2026.***
 
 > This is my previous **Microsoft Company Github Account**.
 > 
